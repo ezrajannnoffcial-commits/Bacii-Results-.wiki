@@ -1,0 +1,92 @@
+Bacii Results
+
+Bacii Results is a web application designed to make it easier for students to view and check their Bac II examination results through a simple, accessible web interface.
+
+Overview
+
+Checking examination results can be inconvenient when official result pages are busy, difficult to navigate, or require students to search through large amounts of information.
+
+Bacii Results provides a cleaner interface that focuses on the information students actually need.
+
+Main Goals
+
+* Make result checking faster and simpler
+* Provide a clean, mobile-friendly interface
+* Reduce unnecessary navigation
+* Make examination information easier to understand
+* Provide a convenient alternative interface for students
+
+Features
+
+📊 Result Lookup
+
+Students can enter the required information to find their examination results.
+
+📱 Mobile-Friendly Design
+
+The interface is designed to work on smartphones as well as desktop browsers.
+
+⚡ Simple User Experience
+
+The application focuses on keeping the result-checking process straightforward and easy to understand.
+
+🎓 Student-Focused
+
+The project is designed specifically around the needs of students checking Bac II examination results.
+
+How It Works
+
+The general workflow is:
+
+1. Open Bacii Results
+2. Enter the required examination information
+3. Submit the information
+4. View the corresponding result
+5. Review the displayed examination information
+
+Technology
+
+Bacii Results is deployed using GitHub Pages.
+
+The project uses standard web technologies and is intended to run directly in a modern web browser without requiring users to install a separate application.
+
+The exact technology stack may change as the project develops.
+
+Privacy & Security
+
+Bacii Results should not be used to collect or expose information that users do not need to provide.
+
+Because GitHub Pages serves the application’s client-side files publicly, developers should never place private credentials, API keys, passwords, or other secrets inside the website’s source code.
+
+If the application handles examination or student information, care should also be taken to avoid unintentionally exposing personal information through:
+
+* HTML source code
+* JavaScript files
+* Browser developer tools
+* Public GitHub commits
+* Repository history
+* Client-side databases or API responses
+
+Project Status
+
+Bacii Results is an evolving project. Features, design, and implementation may change as development continues.
+
+Disclaimer
+
+Bacii Results is an independent web project and should not be considered an official government or Ministry of Education website unless explicitly stated by the relevant authority.
+
+Users should verify important examination information through official sources.
+
+Contribution
+
+Suggestions, bug reports, and improvements are welcome.
+
+If you find an issue with the application, please describe:
+
+* What happened
+* What you expected to happen
+* Your device and browser
+* Steps to reproduce the issue
+
+Bacii Results
+A simple way to check and view Bac II results.
